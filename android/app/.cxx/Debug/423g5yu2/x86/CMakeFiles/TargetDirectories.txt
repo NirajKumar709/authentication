@@ -1,0 +1,2 @@
+D:/niraj workspace/authentication/android/app/.cxx/Debug/423g5yu2/x86/CMakeFiles/edit_cache.dir
+D:/niraj workspace/authentication/android/app/.cxx/Debug/423g5yu2/x86/CMakeFiles/rebuild_cache.dir
